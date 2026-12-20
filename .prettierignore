@@ -41,5 +41,15 @@ skills/why
 skills/workers-best-practices
 skills/wrangler
 
+# Skills copied from Grok Bot as-is; keep them byte-identical to that copy.
+skills/design-md
+skills/design-taste-frontend
+skills/frontend-design
+skills/socratic-tutor
+skills/ui-base
+skills/ui-fundamentals-gate
+skills/ui-taste
+skills/web-design-guidelines
+
 # Plugin skills are symlinks into skills/; format them there.
 plugins/*/skills

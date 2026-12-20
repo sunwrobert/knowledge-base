@@ -229,6 +229,17 @@
       "inKnowledgeBase": true
     },
     {
+      "name": "design-md",
+      "status": "local-or-unverified",
+      "inKnowledgeBase": true,
+      "note": "Personal skill copied from Grok Bot; no external upstream."
+    },
+    {
+      "name": "design-taste-frontend",
+      "note": "Personal skill (tasteskill 2.5.1) copied from Grok Bot, with a ui-base note added.",
+      "inKnowledgeBase": true
+    },
+    {
       "name": "durable-objects",
       "source": "https://github.com/cloudflare/skills",
       "path": "skills/durable-objects",
@@ -285,6 +296,11 @@
       "status": "local-or-unverified",
       "inKnowledgeBase": true,
       "note": "Personal skill; no external upstream."
+    },
+    {
+      "name": "frontend-design",
+      "note": "Copied from Grok Bot, with a ui-base note added.",
+      "inKnowledgeBase": true
     },
     {
       "name": "gh-stack",
@@ -596,6 +612,13 @@
       "inKnowledgeBase": true
     },
     {
+      "name": "socratic-tutor",
+      "source": "https://github.com/janestreet/agent_skills",
+      "path": "socratic-tutor",
+      "note": "Copied from Grok Bot; identical to upstream socratic-tutor/SKILL.md.",
+      "inKnowledgeBase": true
+    },
+    {
       "name": "sol-loop",
       "source": "https://github.com/t3dotgg/tstack",
       "path": "skills/sol-loop",
@@ -708,6 +731,23 @@
       "inKnowledgeBase": false
     },
     {
+      "name": "ui-base",
+      "status": "local-or-unverified",
+      "inKnowledgeBase": true,
+      "note": "Personal skill copied from Grok Bot; no external upstream."
+    },
+    {
+      "name": "ui-fundamentals-gate",
+      "status": "local-or-unverified",
+      "inKnowledgeBase": true,
+      "note": "Personal skill copied from Grok Bot; no external upstream."
+    },
+    {
+      "name": "ui-taste",
+      "note": "Copied from Grok Bot (Uizze ui-taste 0.3.0), with a ui-base note added.",
+      "inKnowledgeBase": true
+    },
+    {
       "name": "unslop",
       "source": "https://github.com/cursor/plugins",
       "path": "pstack/skills/unslop",
@@ -746,6 +786,11 @@
       "trackingMethod": "gh skills add",
       "localBodyDiffers": true,
       "inKnowledgeBase": false
+    },
+    {
+      "name": "web-design-guidelines",
+      "note": "Copied from Grok Bot (vercel web-design-guidelines).",
+      "inKnowledgeBase": true
     },
     {
       "name": "web-perf",
