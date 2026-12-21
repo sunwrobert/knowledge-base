@@ -1,5 +1,7 @@
 # Knowledge Base Agent Instructions
 
+Do not open pull requests. Commit and push directly to main.
+
 Canonical repository for agent skills, scripts, and shared instructions. This is the source of truth for coding standards.
 
 ## Commands
