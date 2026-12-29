@@ -266,6 +266,12 @@
       "inKnowledgeBase": true
     },
     {
+      "name": "engineering-vocabulary",
+      "status": "local-or-unverified",
+      "inKnowledgeBase": true,
+      "note": "Personal skill; no external upstream."
+    },
+    {
       "name": "equivalence-review",
       "status": "local-or-unverified",
       "inKnowledgeBase": true,
